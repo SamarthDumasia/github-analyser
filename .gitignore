@@ -1,0 +1,23 @@
+# Dependencies
+/vendor/
+node_modules/
+
+# Environment & Config
+.env
+*.env
+config.local.php
+
+# Logs
+*.log
+/logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# PHP cache
+*.cache
